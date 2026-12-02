@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">Terminal IDE</string>
+    <string name="app_subtitle">ফাইল ও প্যাকেজ ট্রাবলশুটার</string>
+
+    <string name="action_toggle_rain">কোড রেইন অ্যানিমেশন চালু/বন্ধ</string>
+    <string name="action_history">সাম্প্রতিক ডায়াগনোসিস</string>
+    <string name="action_select_file">ফাইল সিলেক্ট করুন</string>
+    <string name="action_change_file">ফাইল পরিবর্তন</string>
+    <string name="action_clear_file">সিলেক্ট করা ফাইল সরান</string>
+    <string name="action_paste_clipboard">ক্লিপবোর্ড থেকে পেস্ট</string>
+    <string name="action_clear_terminal">টার্মিনাল ইনপুট মুছুন</string>
+    <string name="action_analyze">সমস্যা খুঁজুন ও গাইডলাইন পান</string>
+    <string name="action_analyzing">Termux ল্যাবে বিশ্লেষণ চলছে…</string>
+    <string name="action_retry">আবার চেষ্টা করুন</string>
+    <string name="action_copy">কপি</string>
+    <string name="action_copy_command">কমান্ড কপি</string>
+    <string name="action_copy_guidelines">গাইডলাইন কপি</string>
+    <string name="action_share_guidelines">গাইডলাইন শেয়ার করুন</string>
+    <string name="action_copy_and_open_termux">কপি করে Termux খুলুন</string>
+
+    <string name="section_file_input_title">১. ফাইল বা স্ক্রিপ্ট ইনপুট দিন</string>
+    <string name="section_file_input_subtitle">ফোন থেকে যেকোনো .py, .sh, .js, .c, কনফিগ বা লগ ফাইল সিলেক্ট করুন</string>
+    <string name="toggle_paste_code">ম্যানুয়ালি কোড পেস্ট করুন</string>
+    <string name="hint_manual_code">ফাইল না দিলে এখানে সরাসরি স্ক্রিপ্ট কোড পেস্ট করুন…</string>
+
+    <string name="section_terminal_title">২. Termux টার্মিনাল কোড ও এরর</string>
+    <string name="section_terminal_subtitle">আপনি যে কমান্ড দিয়েছিলেন এবং Termux-এ যে এরর দেখাচ্ছে তা লিখুন বা পেস্ট করুন</string>
+    <string name="hint_terminal_input">$ python main.py\nModuleNotFoundError: No module named \'requests\'</string>
+    <string name="label_quick_errors">দ্রুত এরর টেমপ্লেট:</string>
+
+    <string name="label_explanation_language">বট গাইডলাইনের ভাষা:</string>
+
+    <string name="empty_state_title">Termux এরর ডিবাগ করতে প্রস্তুত</string>
+    <string name="empty_state_body">উপরে আপনার স্ক্রিপ্ট ফাইল বা Termux এরর পেস্ট করুন। বট আপনাকে মূল কারণ, কোন প্যাকেজ ইনস্টল করতে হবে এবং কপি-রেডি কমান্ড জানিয়ে দেবে।</string>
+
+    <string name="section_packages_title">প্রয়োজনীয় প্যাকেজ ইনস্টল</string>
+    <string name="label_termux_pkg">Termux pkg</string>
+    <string name="label_runtime_pkg">রানটাইম / লাইব্রেরি</string>
+    <string name="section_steps_title">ধাপে ধাপে গাইডলাইন</string>
+    <string name="section_all_in_one_title">Termux-এ চালান (একসাথে সব কমান্ড)</string>
+    <string name="termux_paste_hint">কপি করে Termux খুলুন বাটনে চাপুন, তারপর Termux-এ লং-প্রেস করে Paste করুন।</string>
+    <string name="label_pro_tip">Termux টিপস</string>
+
+    <string name="msg_copied">ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="msg_guidelines_copied">পুরো গাইডলাইন ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="msg_termux_opened">কমান্ড কপি হয়েছে! Termux-এ লং-প্রেস করে Paste করুন</string>
+    <string name="msg_termux_not_installed">কমান্ড কপি হয়েছে! এই ফোনে Termux অ্যাপ পাওয়া যায়নি।</string>
+    <string name="msg_clipboard_empty">ক্লিপবোর্ড খালি আছে</string>
+
+    <string name="action_open_menu">নেভিগেশন মেনু খুলুন</string>
+    <string name="menu_header_title">Terminal IDE মেনু</string>
+    <string name="menu_item_troubleshooter">এরর ট্রাবলশুটার</string>
+    <string name="menu_item_troubleshooter_desc">Termux এরর ও মিসিং প্যাকেজ সমাধান</string>
+    <string name="menu_item_project_runner">প্রজেক্ট রান গাইড</string>
+    <string name="menu_item_project_runner_desc">যেকোনো প্ল্যাটফর্মে প্রজেক্ট চালানোর কমান্ড</string>
+
+    <string name="runner_page_title">প্রজেক্ট রান গাইড</string>
+    <string name="runner_file_title">১. প্রজেক্ট ফাইল ইনপুট দিন</string>
+    <string name="runner_file_subtitle">পরীক্ষা করার জন্য আপনার স্ক্রিপ্ট, কনফিগ বা সোর্স ফাইল সিলেক্ট করুন</string>
+    <string name="runner_target_title">২. প্রজেক্ট কোথায় রান করবেন?</string>
+    <string name="runner_target_subtitle">প্ল্যাটফর্ম বা টার্মিনালের নাম লিখুন (যেমন Termux, Ubuntu, Windows PowerShell, Kali, Docker)</string>
+    <string name="runner_target_hint">যেমন Termux on Android, Ubuntu 24.04, Windows PowerShell…</string>
+    <string name="runner_generate_btn">রান কমান্ড ও গাইড তৈরি করুন</string>
+    <string name="runner_generating_btn">রান কমান্ড তৈরি হচ্ছে…</string>
+    <string name="runner_output_title">রান গাইডলাইন ও কমান্ড</string>
+    <string name="runner_empty_title">রান কমান্ড তৈরির জন্য প্রস্তুত</string>
+    <string name="runner_empty_body">উপরে প্রজেক্ট ফাইল সিলেক্ট করে কোথায় চালাবেন লিখুন এবং বাটনে চাপুন। সব সেটআপ ও রান কমান্ড এখানে কপি করার জন্য চলে আসবে।</string>
+    <string name="runner_copy_all_commands">সব কমান্ড কপি করুন</string>
+    <string name="msg_all_commands_copied">সব কমান্ড ক্লিপবোর্ডে কপি হয়েছে</string>
+
+    <string name="splash_boot_status">&gt; initializing_environment...</string>
+    <string name="splash_developer_credit">Developer Limon</string>
+
+    <string name="menu_item_bug_fixer">বাগ স্ক্যানার ও ফিক্সার</string>
+    <string name="menu_item_bug_fixer_desc">বাগের অবস্থান খুঁজুন ও ফিক্স করা ফাইল নামান</string>
+
+    <string name="bug_page_title">বাগ স্ক্যানার ও ফিক্সার</string>
+    <string name="bug_file_title">১. স্ক্যান করার ফাইল দিন</string>
+    <string name="bug_file_subtitle">বাগ খোঁজার জন্য যেকোনো সোর্স কোড বা স্ক্রিপ্ট ফাইল সিলেক্ট করুন</string>
+    <string name="bug_scan_btn">ফাইলের বাগ স্ক্যান করুন</string>
+    <string name="bug_scanning_btn">ফাইলে বাগ খোঁজা হচ্ছে…</string>
+    <string name="bug_fix_btn">সব বাগ ফিক্স করে ফাইল তৈরি করুন</string>
+    <string name="bug_fixing_btn">ফাইলের বাগ ঠিক করা হচ্ছে…</string>
+    <string name="bug_empty_title">ফাইল অডিট করতে প্রস্তুত</string>
+    <string name="bug_empty_body">উপরে ফাইল সিলেক্ট বা কোড পেস্ট করে Scan File for Bugs-এ চাপুন। ফাইলের কোথায় কী বাগ আছে তা দেখাবে এবং অটো-ফিক্স করে ফাইল ডাউনলোড করা যাবে।</string>
+    <string name="bug_copy_report">বাগ রিপোর্ট কপি</string>
+    <string name="bug_download_file">ফিক্সড ফাইল ডাউনলোড</string>
+    <string name="bug_copy_fixed_code">ফিক্সড কোড কপি</string>
+    <string name="msg_bug_report_copied">বাগ রিপোর্ট ও গাইডলাইন কপি হয়েছে</string>
+    <string name="msg_fixed_code_copied">ফিক্স করা কোড ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="msg_fixed_file_saved">ফিক্স করা ফাইল ডাউনলোড ও সেভ হয়েছে!</string>
+
+    <string name="bug_prompt_btn">বাগ-ফিক্স প্রম্পট ফাইল তৈরি করুন</string>
+    <string name="bug_prompt_building_btn">প্রম্পট ফাইল তৈরি হচ্ছে…</string>
+    <string name="bug_download_prompt">প্রম্পট ফাইল ডাউনলোড</string>
+    <string name="bug_copy_prompt">প্রম্পট কপি</string>
+    <string name="msg_prompt_copied">বাগ-ফিক্স প্রম্পট ক্লিপবোর্ডে কপি হয়েছে</string>
+    <string name="msg_prompt_file_saved">বাগ-ফিক্স প্রম্পট ফাইল ডাউনলোড ও সেভ হয়েছে!</string>
+
+    <string name="menu_item_feature_explorer">ফিচার এক্সপ্লোরার</string>
+    <string name="menu_item_feature_explorer_desc">ফাইলের সব ফিচার ও ধাপে ধাপে কাজের নিয়ম দেখুন</string>
+
+    <string name="feature_page_title">ফিচার এক্সপ্লোরার</string>
+    <string name="feature_file_title">১. দেখার জন্য ফাইল দিন</string>
+    <string name="feature_file_subtitle">ফাইলের ভেতরের সব ফিচার জানতে সোর্স কোড বা স্ক্রিপ্ট সিলেক্ট করুন</string>
+    <string name="feature_analyze_btn">ফাইলের ফিচার ও ধাপ বিশ্লেষণ করুন</string>
+    <string name="feature_analyzing_btn">ফাইলের ফিচার বিশ্লেষণ চলছে…</string>
+    <string name="feature_empty_title">ফাইলের ফিচার দেখার জন্য প্রস্তুত</string>
+    <string name="feature_empty_body">উপরে ফাইল সিলেক্ট বা কোড পেস্ট করে বাটনে চাপুন। ফাইলে কী কী ফিচার আছে এবং কোনটি কীভাবে ধাপে ধাপে কাজ করে তা এখানে দেখাবে।</string>
+    <string name="feature_copy_breakdown">ফিচার কপি</string>
+    <string name="msg_features_copied">ফিচার তালিকা ক্লিপবোর্ডে কপি হয়েছে</string>
+
+    <string name="action_sql_database">SQL ডেটাবেজ হিস্টোরি</string>
+    <string name="sql_sheet_title">SQLite ডেটাবেজ রেকর্ড</string>
+    <string name="sql_sheet_subtitle">লোকালি terminal_ide_sql.db-তে সেভ আছে</string>
+    <string name="sql_search_hint">টাইটেল বা ফাইলের নাম দিয়ে রেকর্ড খুঁজুন…</string>
+    <string name="sql_empty_title">এখনও কোনো SQL রেকর্ড নেই</string>
+    <string name="sql_empty_body">অ্যাপের যেকোনো টুল চালালে ফলাফল স্বয়ংক্রিয়ভাবে আপনার SQLite ডেটাবেজে সেভ হয়ে যাবে।</string>
+    <string name="sql_clear_all">সব মুছুন</string>
+    <string name="sql_open_record">খুলুন</string>
+    <string name="msg_sql_record_copied">সেভ করা SQL রেকর্ড কপি হয়েছে</string>
+    <string name="msg_sql_cleared">সব SQL ডেটাবেজ রেকর্ড মুছে ফেলা হয়েছে</string>
+
+    <string name="menu_item_command_library">কমান্ড লাইব্রেরি</string>
+    <string name="menu_item_command_library_desc">Termux, ওয়েবসাইট, Windows CLI ও VPS কমান্ড</string>
+    <string name="command_page_title">কমান্ড লাইব্রেরি</string>
+    <string name="command_search_hint">খুঁজুন (php, node, winget, apt, nginx, pm2)…</string>
+    <string name="command_offline_badge">১০০% অফলাইন • Termux, Windows ও VPS</string>
+    <string name="command_env_label">টার্মিনাল প্ল্যাটফর্ম:</string>
+    <string name="action_share_command">শেয়ার করুন</string>
+    <string name="command_save_sql">SQLite-এ কমান্ড সেভ করুন</string>
+    <string name="command_saved_sql">SQLite-এ সেভ করা আছে</string>
+    <string name="msg_command_saved_sql">কমান্ড SQLite ডেটাবেজে সেভ হয়েছে</string>
+    <string name="command_empty_title">কোনো কমান্ড পাওয়া যায়নি</string>
+    <string name="command_empty_body">php, node, winget, apt, nginx লিখে খুঁজুন অথবা উপরের টার্মিনাল প্ল্যাটফর্ম পরিবর্তন করুন।</string>
+
+    <string name="menu_item_api_settings">AI প্রোভাইডার ও API সেটিংস</string>
+    <string name="menu_item_api_settings_desc">Gemini, OpenAI, OpenRouter, Groq, Claude বা কাস্টম AI</string>
+    <string name="api_page_title">AI প্রোভাইডার সেটিংস</string>
+    <string name="api_status_title">সক্রিয় AI প্রোভাইডার</string>
+    <string name="api_provider_select_title">১. AI প্রোভাইডার বেছে নিন</string>
+    <string name="api_provider_select_subtitle">যেকোনো প্রোভাইডার সিলেক্ট করে তার মডেল ও API Key সেট করুন</string>
+    <string name="api_provider_config_title">২. এন্ডপয়েন্ট, মডেল ও API Key সেট করুন</string>
+    <string name="api_base_url_label">বেস URL (এন্ডপয়েন্ট)</string>
+    <string name="api_base_url_reset">ডিফল্ট বেস URL রিসেট</string>
+    <string name="api_model_name_label">মডেলের নাম</string>
+    <string name="api_suggested_models_label">দ্রুত ও প্রাপ্ত মডেল:</string>
+    <string name="api_key_field_label">API Key</string>
+    <string name="api_input_title">কাস্টম AI API Key সেট করুন</string>
+    <string name="api_input_subtitle">আপনার ফোনে নিরাপদে সেভ থাকবে এবং সব AI টুলে ব্যবহৃত হবে</string>
+    <string name="api_input_hint">AIzaSy…</string>
+    <string name="api_save_btn">API Key সেভ করুন</string>
+    <string name="api_save_activate_btn">সেভ ও সক্রিয় করুন</string>
+    <string name="api_test_btn">কানেকশন টেস্ট</string>
+    <string name="api_test_models_btn">টেস্ট ও মডেল লোড</string>
+    <string name="api_testing_btn">টেস্ট ও মডেল লোড হচ্ছে…</string>
+    <string name="api_clear_btn">রিসেট / কী মুছুন</string>
+    <string name="api_reset_provider_btn">প্রোভাইডার রিসেট</string>
+    <string name="api_toggle_visibility">API Key দেখুন বা লুকান</string>
+    <string name="msg_api_key_saved">কাস্টম Gemini API Key সেভ হয়েছে!</string>
+    <string name="msg_provider_saved">AI প্রোভাইডার সেভ ও সক্রিয় হয়েছে!</string>
+    <string name="msg_api_key_cleared">কাস্টম API Key সরানো হয়েছে। ডিফল্ট সেটিংস চলছে।</string>
+    <string name="msg_provider_cleared">প্রোভাইডার সেটিংস রিসেট হয়েছে।</string>
+    <string name="msg_api_key_empty_save">এই প্রোভাইডারের জন্য আগে আপনার API Key লিখুন বা পেস্ট করুন।</string>
+    <string name="api_howto_title">কীভাবে ব্যবহার করবেন</string>
+    <string name="api_howto_body">১. উপরে যেকোনো AI প্রোভাইডার বেছে নিন (Gemini, OpenAI/ChatGPT, OpenRouter, Groq, DeepSeek, Claude অথবা Custom OpenAI-Compatible)।\n২. আপনার API Key দিন, প্রয়োজন হলে মডেলের নাম বা বেস URL পরিবর্তন করুন এবং টেস্ট ও মডেল লোড চাপুন।\n৩. সেভ ও সক্রিয় করুন বাটনে চাপলেই অ্যাপের সব টুল ওই AI দিয়ে চলবে।</string>
+
+    <string name="menu_item_project_analyzer">প্রজেক্ট ও ZIP অ্যানালাইজার</string>
+    <string name="menu_item_project_analyzer_desc">পুরো .zip বা একসাথে অনেক ফাইল স্ক্যান করুন</string>
+    <string name="project_analyzer_page_title">ZIP ও প্রজেক্ট স্ক্যানার</string>
+    <string name="project_input_title">১. প্রজেক্ট ZIP বা একাধিক ফাইল দিন</string>
+    <string name="project_input_subtitle">একটি .zip আর্কাইভ অথবা একসাথে একাধিক কোড/কনফিগ ফাইল সিলেক্ট করুন</string>
+    <string name="project_pick_zip_btn">.zip ফাইল নিন</string>
+    <string name="project_pick_files_btn">একাধিক ফাইল নিন</string>
+    <string name="project_add_more_files_btn">আরও ফাইল যোগ করুন</string>
+    <string name="project_target_hint">টার্গেট রানটাইম (যেমন Termux, Ubuntu, Node.js)</string>
+    <string name="project_analyze_btn">প্রজেক্ট আর্কিটেকচার ও বাগ স্ক্যান করুন</string>
+    <string name="project_analyzing_btn">প্রজেক্ট ফাইল স্ক্যান হচ্ছে…</string>
+    <string name="project_empty_title">পুরো প্রজেক্ট স্ক্যান করতে প্রস্তুত</string>
+    <string name="project_empty_body">একটি .zip ফাইল বা একাধিক ফাইল একসাথে দিন। স্ক্যানারটি পুরো প্রজেক্টের আর্কিটেকচার, সব ফাইলের কাজ, ক্রস-ফাইল বাগ ও রান কমান্ড বের করে দেবে।</string>
+    <string name="project_copy_report">পুরো রিপোর্ট কপি</string>
+    <string name="msg_project_report_copied">প্রজেক্ট রিপোর্ট ক্লিপবোর্ডে কপি হয়েছে</string>
+
+    <string name="app_language_title">অ্যাপের ভাষা (Language)</string>
+    <string name="app_language_english">English</string>
+    <string name="app_language_bangla">বাংলা</string>
+    <string name="msg_app_language_changed">অ্যাপের ভাষা বাংলা করা হয়েছে</string>
+</resources>

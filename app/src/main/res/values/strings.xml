@@ -1,0 +1,188 @@
+<resources>
+    <string name="app_name">Terminal IDE</string>
+    <string name="app_subtitle">File &amp; Package Troubleshooter</string>
+
+    <string name="action_toggle_rain">Toggle code rain animation</string>
+    <string name="action_history">Recent diagnoses</string>
+    <string name="action_select_file">Select File</string>
+    <string name="action_change_file">Change File</string>
+    <string name="action_clear_file">Remove selected file</string>
+    <string name="action_paste_clipboard">Paste from clipboard</string>
+    <string name="action_clear_terminal">Clear terminal input</string>
+    <string name="action_analyze">Diagnose &amp; Get Guidelines</string>
+    <string name="action_analyzing">Analyzing in Termux Lab…</string>
+    <string name="action_retry">Retry Analysis</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_copy_command">Copy Command</string>
+    <string name="action_copy_guidelines">Copy Guidelines</string>
+    <string name="action_share_guidelines">Share guidelines</string>
+    <string name="action_copy_and_open_termux">Copy &amp; Open Termux</string>
+
+    <string name="section_file_input_title">1. Input File or Script</string>
+    <string name="section_file_input_subtitle">Pick any .py, .sh, .js, .c, config, or log file from your device</string>
+    <string name="toggle_paste_code">Paste code snippet manually</string>
+    <string name="hint_manual_code">Paste script contents here if not picking a file…</string>
+
+    <string name="section_terminal_title">2. Termux Terminal Code &amp; Error</string>
+    <string name="section_terminal_subtitle">Write or paste the command you typed and the error output shown in Termux</string>
+    <string name="hint_terminal_input">$ python main.py\nModuleNotFoundError: No module named \'requests\'</string>
+    <string name="label_quick_errors">Quick error templates:</string>
+
+    <string name="label_explanation_language">Bot guideline language:</string>
+
+    <string name="empty_state_title">Ready to Debug Your Termux Run</string>
+    <string name="empty_state_body">Upload your script file or paste the Termux terminal error on the left/above. The bot will tell you the exact root cause, missing packages to install, and copy-ready commands.</string>
+
+    <string name="section_packages_title">Required Packages to Install</string>
+    <string name="label_termux_pkg">Termux pkg</string>
+    <string name="label_runtime_pkg">Runtime / Library</string>
+    <string name="section_steps_title">Step-by-Step Guidelines</string>
+    <string name="section_all_in_one_title">Run in Termux (All-in-One)</string>
+    <string name="termux_paste_hint">Tap Copy &amp; Open Termux, then long-press inside Termux and choose Paste.</string>
+    <string name="label_pro_tip">Termux Tip</string>
+
+    <string name="msg_copied">Copied to clipboard</string>
+    <string name="msg_guidelines_copied">Full guidelines copied to clipboard</string>
+    <string name="msg_termux_opened">Command copied! Long-press &gt; Paste in Termux</string>
+    <string name="msg_termux_not_installed">Command copied! Termux app was not found on this device.</string>
+    <string name="msg_clipboard_empty">Clipboard is empty</string>
+
+    <string name="action_open_menu">Open navigation menu</string>
+    <string name="menu_header_title">Terminal IDE Menu</string>
+    <string name="menu_item_troubleshooter">Error Troubleshooter</string>
+    <string name="menu_item_troubleshooter_desc">Fix Termux errors &amp; missing packages</string>
+    <string name="menu_item_project_runner">Project Run Guide</string>
+    <string name="menu_item_project_runner_desc">Get setup &amp; run commands for any platform</string>
+
+    <string name="runner_page_title">Project Run Guide</string>
+    <string name="runner_file_title">1. Input Project File</string>
+    <string name="runner_file_subtitle">Select your script, config, or source file to inspect</string>
+    <string name="runner_target_title">2. Where to Run This Project?</string>
+    <string name="runner_target_subtitle">Write the platform or terminal (e.g. Termux, Ubuntu, Windows PowerShell, Kali, Docker)</string>
+    <string name="runner_target_hint">e.g. Termux on Android, Ubuntu 24.04, Windows PowerShell…</string>
+    <string name="runner_generate_btn">Generate Run Commands &amp; Guide</string>
+    <string name="runner_generating_btn">Generating Run Commands…</string>
+    <string name="runner_output_title">Run Guidelines &amp; Commands</string>
+    <string name="runner_empty_title">Ready to Generate Run Commands</string>
+    <string name="runner_empty_body">Pick your project file above, type where you want to run it, and tap the button. All setup and run commands will appear here ready to copy.</string>
+    <string name="runner_copy_all_commands">Copy All Commands</string>
+    <string name="msg_all_commands_copied">All commands copied to clipboard</string>
+
+    <string name="splash_boot_status">&gt; initializing_environment...</string>
+    <string name="splash_developer_credit">Developer Limon</string>
+
+    <string name="menu_item_bug_fixer">Bug Scanner &amp; Fixer</string>
+    <string name="menu_item_bug_fixer_desc">Find bug locations, risks &amp; download fixed file</string>
+
+    <string name="bug_page_title">Bug Scanner &amp; Fixer</string>
+    <string name="bug_file_title">1. Input File to Scan</string>
+    <string name="bug_file_subtitle">Pick any source code or script file to inspect for bugs</string>
+    <string name="bug_scan_btn">Scan File for Bugs</string>
+    <string name="bug_scanning_btn">Scanning File for Bugs…</string>
+    <string name="bug_fix_btn">Fix All Bugs &amp; Build File</string>
+    <string name="bug_fixing_btn">Fixing Bugs in File…</string>
+    <string name="bug_empty_title">Ready to Audit Your File</string>
+    <string name="bug_empty_body">Pick a file or paste code above, then tap Scan File for Bugs to see exact bug locations, potential problems, and fix guidelines. You can also auto-fix and download the repaired file.</string>
+    <string name="bug_copy_report">Copy Bug Report</string>
+    <string name="bug_download_file">Download Fixed File</string>
+    <string name="bug_copy_fixed_code">Copy Fixed Code</string>
+    <string name="msg_bug_report_copied">Bug report &amp; guidelines copied</string>
+    <string name="msg_fixed_code_copied">Fixed file code copied to clipboard</string>
+    <string name="msg_fixed_file_saved">Fixed file downloaded &amp; saved!</string>
+
+    <string name="bug_prompt_btn">Generate Bug-Fix Prompt File</string>
+    <string name="bug_prompt_building_btn">Generating Prompt File…</string>
+    <string name="bug_download_prompt">Download Prompt File</string>
+    <string name="bug_copy_prompt">Copy Prompt</string>
+    <string name="msg_prompt_copied">Bug-fix prompt copied to clipboard</string>
+    <string name="msg_prompt_file_saved">Bug-fix prompt file downloaded &amp; saved!</string>
+
+    <string name="menu_item_feature_explorer">Feature Explorer</string>
+    <string name="menu_item_feature_explorer_desc">List file features &amp; step-by-step workflow</string>
+
+    <string name="feature_page_title">Feature Explorer</string>
+    <string name="feature_file_title">1. Input File to Inspect</string>
+    <string name="feature_file_subtitle">Select any source code or script file to explore its features</string>
+    <string name="feature_analyze_btn">Inspect Features &amp; Step-by-Step Flow</string>
+    <string name="feature_analyzing_btn">Analyzing File Features…</string>
+    <string name="feature_empty_title">Ready to Explore File Features</string>
+    <string name="feature_empty_body">Pick a file or paste code above, then tap the button. Every feature inside the file, its exact name, and how it works step by step will appear here.</string>
+    <string name="feature_copy_breakdown">Copy Features</string>
+    <string name="msg_features_copied">Feature breakdown copied to clipboard</string>
+
+    <string name="action_sql_database">SQL Database History</string>
+    <string name="sql_sheet_title">SQLite Database Records</string>
+    <string name="sql_sheet_subtitle">Saved locally in terminal_ide_sql.db</string>
+    <string name="sql_search_hint">Search saved records by title or filename…</string>
+    <string name="sql_empty_title">No SQL Records Saved Yet</string>
+    <string name="sql_empty_body">Run any tool (Troubleshooter, Run Guide, Bug Scanner, or Feature Explorer) and results are saved automatically in your SQLite database.</string>
+    <string name="sql_clear_all">Clear All</string>
+    <string name="sql_open_record">Open</string>
+    <string name="msg_sql_record_copied">Saved SQL record copied to clipboard</string>
+    <string name="msg_sql_cleared">All SQL database records cleared</string>
+
+    <string name="menu_item_command_library">Command Library</string>
+    <string name="menu_item_command_library_desc">Termux, Websites, Windows CLI &amp; VPS commands</string>
+    <string name="command_page_title">Command Library</string>
+    <string name="command_search_hint">Search php, node, winget, apt, nginx, pm2, python…</string>
+    <string name="command_offline_badge">100% Offline • Termux, Windows &amp; VPS</string>
+    <string name="command_env_label">Terminal Environment:</string>
+    <string name="action_share_command">Share Command</string>
+    <string name="command_save_sql">Save command to SQLite</string>
+    <string name="command_saved_sql">Command saved in SQLite</string>
+    <string name="msg_command_saved_sql">Command saved to SQLite database</string>
+    <string name="command_empty_title">No Matching Commands Found</string>
+    <string name="command_empty_body">Try searching php, node, winget, apt, nginx, pm2, or switch the terminal environment above.</string>
+
+    <string name="menu_item_api_settings">AI Provider &amp; API Settings</string>
+    <string name="menu_item_api_settings_desc">Gemini, OpenAI, OpenRouter, Groq, Claude or Custom AI</string>
+    <string name="api_page_title">AI Provider Settings</string>
+    <string name="api_status_title">Active AI Provider</string>
+    <string name="api_provider_select_title">1. Choose AI Provider</string>
+    <string name="api_provider_select_subtitle">Select any AI provider below to configure or activate it</string>
+    <string name="api_provider_config_title">2. Configure Endpoint, Model &amp; Key</string>
+    <string name="api_base_url_label">Base URL (Endpoint)</string>
+    <string name="api_base_url_reset">Reset default Base URL</string>
+    <string name="api_model_name_label">Model Name</string>
+    <string name="api_suggested_models_label">Quick &amp; Discovered Models:</string>
+    <string name="api_key_field_label">API Key</string>
+    <string name="api_input_title">Set Custom AI API Key</string>
+    <string name="api_input_subtitle">Saved securely on your device and used automatically across all AI tools</string>
+    <string name="api_input_hint">AIzaSy…</string>
+    <string name="api_save_btn">Save API Key</string>
+    <string name="api_save_activate_btn">Save &amp; Activate Provider</string>
+    <string name="api_test_btn">Test Connection</string>
+    <string name="api_test_models_btn">Test &amp; Fetch Models</string>
+    <string name="api_testing_btn">Testing &amp; Loading…</string>
+    <string name="api_clear_btn">Reset / Remove Key</string>
+    <string name="api_reset_provider_btn">Reset Provider</string>
+    <string name="api_toggle_visibility">Toggle API key visibility</string>
+    <string name="msg_api_key_saved">Custom Gemini API key saved!</string>
+    <string name="msg_provider_saved">AI provider configuration saved &amp; activated!</string>
+    <string name="msg_api_key_cleared">Custom API key removed. Using default configuration.</string>
+    <string name="msg_provider_cleared">Provider settings reset to default.</string>
+    <string name="msg_api_key_empty_save">Please enter or paste an API key for this provider first.</string>
+    <string name="api_howto_title">How It Works</string>
+    <string name="api_howto_body">1. Choose any AI provider above (Google Gemini, OpenAI/ChatGPT, OpenRouter, Groq, DeepSeek, Claude, or Custom OpenAI-Compatible).\n2. Enter your API key, adjust the Model Name or Base URL if needed, and tap Test &amp; Fetch Models.\n3. Tap Save &amp; Activate Provider — all Terminal IDE tools immediately switch to that AI.</string>
+
+    <string name="menu_item_project_analyzer">Project &amp; ZIP Analyzer</string>
+    <string name="menu_item_project_analyzer_desc">Scan .zip archives or multiple files together</string>
+    <string name="project_analyzer_page_title">ZIP &amp; Project Scanner</string>
+    <string name="project_input_title">1. Load Project ZIP or Multiple Files</string>
+    <string name="project_input_subtitle">Pick a .zip repository or select multiple source/config files at once</string>
+    <string name="project_pick_zip_btn">Pick .zip Archive</string>
+    <string name="project_pick_files_btn">Pick Multiple Files</string>
+    <string name="project_add_more_files_btn">Add More Files</string>
+    <string name="project_target_hint">Target runtime (e.g. Termux, Ubuntu, Node.js)</string>
+    <string name="project_analyze_btn">Analyze Project Architecture &amp; Bugs</string>
+    <string name="project_analyzing_btn">Scanning Project Files…</string>
+    <string name="project_empty_title">Ready to Scan Entire Project</string>
+    <string name="project_empty_body">Upload a .zip project archive or pick multiple files together. The scanner maps your architecture, finds cross-file bugs, and builds setup &amp; run commands.</string>
+    <string name="project_copy_report">Copy Full Report</string>
+    <string name="msg_project_report_copied">Project analysis report copied to clipboard</string>
+
+    <string name="app_language_title">App Language</string>
+    <string name="app_language_english">English</string>
+    <string name="app_language_bangla">বাংলা</string>
+    <string name="msg_app_language_changed">App language updated</string>
+</resources>
